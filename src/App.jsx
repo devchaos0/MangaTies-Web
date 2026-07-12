@@ -48,7 +48,7 @@ const App = () => {
         {/* Navigation */}
         <nav className="navbar">
           <div className="nav-brand">
-            <span className="brand-icon">📚</span>
+            <span className="brand-icon"></span>
             <span className="brand-name">
               Manga<span>Ties</span>
             </span>
@@ -153,7 +153,7 @@ const App = () => {
         <footer className="footer">
           <div className="footer-content">
             <div className="footer-brand">
-              <span className="footer-icon">📚</span>
+              <span className="footer-icon"></span>
               <span className="footer-name">
                 Manga<span>Ties</span>
               </span>
